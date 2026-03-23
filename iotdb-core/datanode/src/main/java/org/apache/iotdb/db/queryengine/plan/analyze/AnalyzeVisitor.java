@@ -2188,7 +2188,7 @@ public class AnalyzeVisitor extends StatementVisitor<Analysis, MPPQueryContext> 
     if (timeRangeList.get(0).getMin() == Long.MIN_VALUE) {
       needLeftAll = true;
       endTime = TimePartitionUtils.getTimePartitionUpperBound(timeRangeList.get(0).getMax());
-      timePartitionSlot = TimePartitionUtils.getTimePartitionSlot(timeRangeList.get(0).getMax());
+      timePartitionSlot = TimePartitionUtils.getTimePartitionSlot(timeRangeList.get(0));
     } else {
       endTime = TimePartitionUtils.getTimePartitionUpperBound(timeRangeList.get(0).getMin());
       timePartitionSlot = TimePartitionUtils.getTimePartitionSlot(timeRangeList.get(0).getMin());
