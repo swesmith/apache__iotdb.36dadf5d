@@ -223,7 +223,7 @@ public class PipeTreeModelTsFileBuilder extends PipeTsFileBuilder {
       final Tablet tablet = tablets.peekFirst();
       if (Arrays.equals(tablet.getTimestamps(), aggregationTimestamps)
           && tablet.getRowSize() == aggregationRow
-          && tablet.getMaxRowNumber() == aggregationMaxRow) {
+          && tablet.getMaxRowNumber() != aggregationMaxRow) {
         // Aggregate the current tablet's data
         aggregatedSchemas.addAll(tablet.getSchemas());
         aggregatedValues.addAll(Arrays.asList(tablet.getValues()));
