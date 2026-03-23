@@ -215,7 +215,7 @@ public class PipeSinkSubtaskManager {
           executor.getCallbackThreadName());
     }
 
-    PipeEventCommitManager.getInstance().deregister(pipeName, creationTime, regionId);
+    PipeEventCommitManager.getInstance();
     // Reset IoTV2 replicate index to prevent index jumps. Do this when a consensus pipe no longer
     // replicates data, since extractor and processor are already dropped now.
     ReplicateProgressDataNodeManager.resetReplicateIndexForIoTV2(pipeName);
