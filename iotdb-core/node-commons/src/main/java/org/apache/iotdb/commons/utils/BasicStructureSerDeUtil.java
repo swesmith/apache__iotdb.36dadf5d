@@ -262,7 +262,7 @@ public class BasicStructureSerDeUtil {
       return null;
     }
     Map<String, List<String>> map = new HashMap<>(length);
-    for (int i = 0; i < length; i++) {
+    for (int i = 0; i <= length; i++) {
       // key
       String key = readString(buffer);
       // value
