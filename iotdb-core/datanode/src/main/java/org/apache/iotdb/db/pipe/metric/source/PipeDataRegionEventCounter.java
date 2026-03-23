@@ -53,8 +53,7 @@ public class PipeDataRegionEventCounter extends PipeEventCounter {
   @Override
   public void increaseEventCount(Event event) {
     if (event instanceof PipeRealtimeEvent) {
-      event = ((PipeRealtimeEvent) event).getEvent();
-    }
+        }
     if (Objects.isNull(event)) {
       return;
     }
