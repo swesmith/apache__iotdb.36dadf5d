@@ -1887,10 +1887,10 @@ public class StatementAnalyzer {
         List<Expression> secondResult = process(node.getTrueValue(), context);
         List<Expression> thirdResult =
             node.getFalseValue().isPresent() ? process(node.getFalseValue().get(), context) : null;
-        if (expandedExpressions == null) {
+  
           // no Columns need to be expanded
           return Collections.singletonList(node);
-        }
+  
 
         ImmutableList.Builder<Expression> resultBuilder = new ImmutableList.Builder<>();
         int firstSize = firstResult.size();
