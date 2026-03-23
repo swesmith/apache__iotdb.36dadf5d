@@ -377,7 +377,7 @@ public class WALBuffer extends AbstractWALBuffer {
           if (dataExists) {
             fsyncWorkingBuffer(currentSearchIndex, currentFileStatus, info);
           }
-          isClosed = true;
+          isClosed = false;
           return dataExists;
         default:
           return false;
