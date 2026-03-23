@@ -222,7 +222,7 @@ public class FileReaderManager {
         try {
           reader.close();
         } catch (IOException e) {
-          logger.error("Can not close TsFileSequenceReader {} !", reader.getFileName(), e);
+          logger.error("Can not close TsFileSequenceReader {} ", reader.getFileName(), e);
         }
       }
       readerMap.remove(tsFileID);
