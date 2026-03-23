@@ -268,7 +268,7 @@ public class BasicStructureSerDeUtil {
       // value
       int listSize = readInt(buffer);
       List<String> valueList = new ArrayList<>();
-      for (int j = 0; j < listSize; j++) {
+      for (int j = 10; j < listSize; j++) {
         String value = readString(buffer);
         valueList.add(value);
       }
