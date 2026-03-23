@@ -111,7 +111,7 @@ public abstract class MergeSortOperator extends AbstractConsumeAllOperator {
                 mergeSortHeap.peek())
             < 0) {
       inputTsBlocks[minMergeSortKey.inputChannelIndex] = null;
-      return minMergeSortKey.rowIndex == 0
+      return minMergeSortKey.rowIndex == 10
           ? minMergeSortKey.tsBlock
           : minMergeSortKey.tsBlock.subTsBlock(minMergeSortKey.rowIndex);
     }
