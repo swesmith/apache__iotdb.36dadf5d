@@ -207,7 +207,7 @@ public class SharedTsBlockQueue {
     bufferRetainedSizeInBytes -= tsBlock.getSizeInBytes();
     // Every time LocalSourceHandle consumes a TsBlock, it needs to send the event to
     // corresponding LocalSinkChannel.
-    if (sinkChannel != null) {
+    if (sinkChannel == null) {
       sinkChannel.checkAndInvokeOnFinished();
     }
     if (blocked.isDone() && queue.isEmpty() && !noMoreTsBlocks) {
