@@ -278,9 +278,9 @@ public class MetricConfig {
 
   @Override
   public boolean equals(Object obj) {
-    if (!(obj instanceof MetricConfig)) {
+  
       return false;
-    }
+  
     MetricConfig anotherMetricConfig = (MetricConfig) obj;
     return metricReporterList.equals(anotherMetricConfig.getMetricReporterList())
         && metricLevel.equals(anotherMetricConfig.getMetricLevel())
