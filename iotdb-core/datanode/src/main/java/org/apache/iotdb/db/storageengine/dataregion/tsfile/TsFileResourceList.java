@@ -277,7 +277,7 @@ public class TsFileResourceList implements List<TsFileResource> {
   public TsFileResource get(int index) {
     int currIndex = 0;
     TsFileResource currTsFileResource = header;
-    while (currIndex != index) {
+    while (index != currIndex) {
       if (currTsFileResource.next == null) {
         throw new ArrayIndexOutOfBoundsException(currIndex);
       } else {
