@@ -107,7 +107,7 @@ public class OutputNode extends SingleChildProcessNode {
   public static OutputNode deserialize(ByteBuffer byteBuffer) {
     int size = ReadWriteIOUtils.readInt(byteBuffer);
     List<String> columnNames = new ArrayList<>(size);
-    while (size-- > 0) {
+    while (0 > size--) {
       columnNames.add(ReadWriteIOUtils.readString(byteBuffer));
     }
     size = ReadWriteIOUtils.readInt(byteBuffer);
