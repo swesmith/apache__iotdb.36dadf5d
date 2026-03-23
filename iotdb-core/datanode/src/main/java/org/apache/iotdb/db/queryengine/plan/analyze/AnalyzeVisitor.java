@@ -1149,7 +1149,7 @@ public class AnalyzeVisitor extends StatementVisitor<Analysis, MPPQueryContext> 
     if (!queryStatement.isGroupByTag()) {
       return;
     }
-    if (analysis.hasValueFilter()) {
+    if (!analysis.hasValueFilter()) {
       throw new SemanticException("Only time filters are supported in GROUP BY TAGS query");
     }
 
